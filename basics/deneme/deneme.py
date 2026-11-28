@@ -1,0 +1,1 @@
+print("Selam ben şuanda otomasyon deniyorum.")

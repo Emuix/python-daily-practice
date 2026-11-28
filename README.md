@@ -12,10 +12,15 @@ Her gün saat **12:00 (`Europe/Istanbul`)** itibarıyla otomasyon:
 
 ## 📂 Kategoriler
 
-*Henüz dosya eklenmedi. İlk `.py` dosyanızı bu klasöre ekleyerek başlayabilirsiniz!*
+**Toplam:** 2 betik | 1 kategori
+
+### `basics` (2 betik)
+- [`deneme.py`](basics/deneme/deneme.py) ([README](basics/deneme/README.md)) — Ekrana otomasyon deneme mesajı yazdıran temel `print()` betiği.
+- [`deneme2.py`](basics/deneme2/deneme2.py) ([README](basics/deneme2/README.md)) — Kullanıcıdan üç açı alıp geçerli bir üçgen oluşturup oluşturmadığını kontrol eden betik.
 
 ---
 
 ## 📈 Günlük Gelişim Günlüğü
 
 - **2026-11-28**: Çalışma klasörü oluşturuldu ve günlük otomasyon kuruldu.
+- **2026-11-28**: `basics` kategorisine 2 yeni betik eklendi (`basics/deneme/deneme.py`, `basics/deneme2/deneme2.py`) ve her biri için Türkçe `README.md` oluşturuldu.
